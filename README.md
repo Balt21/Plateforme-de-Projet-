@@ -65,7 +65,7 @@ Projet libre d’utilisation.
 
 ## 👤 Auteur
 
-Projet réalisé par **[Ton Nom]** dans le cadre d’un apprentissage en développement web.
+Projet réalisé par **Hachimi - Balthazar - Seif - Jad** dans le cadre d’un apprentissage en développement web.
 
 ---
 
@@ -75,3 +75,4 @@ Si tu veux, je peux aussi faire :
 ✨ Une version en anglais
 
 Souhaites-tu une autre version ?
+
