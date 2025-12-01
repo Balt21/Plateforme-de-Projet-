@@ -69,10 +69,5 @@ Projet réalisé par **Hachimi - Balthazar - Seif - Jad** dans le cadre d’un a
 
 ---
 
-Si tu veux, je peux aussi faire :
-✨ Une version encore plus courte
-✨ Une version professionnelle pour CV
-✨ Une version en anglais
 
-Souhaites-tu une autre version ?
 
