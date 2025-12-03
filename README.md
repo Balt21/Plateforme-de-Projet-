@@ -1,5 +1,3 @@
-Voici une version **simple, claire et sans aucune ligne de code**, parfaite pour ton README GitHub 👇
-
 ---
 
 # 📌 Plateforme de Gestion de Projets
@@ -68,6 +66,7 @@ Projet libre d’utilisation.
 Projet réalisé par **Hachimi - Balthazar - Seif - Jad** dans le cadre d’un apprentissage en développement web.
 
 ---
+
 
 
 
